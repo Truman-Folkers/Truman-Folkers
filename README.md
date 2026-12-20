@@ -29,3 +29,5 @@ I'm a software engineering student at **Iowa State University** and the founder 
 - **LinkedIn:** [linkedin.com/in/truman-folkers](https://www.linkedin.com/in/truman-folkers)
 - **Portfolio / Website:** [Click Here](https://trumanfolkers.vercel.app)
 - **Email:** [truman.folkers91@gmail.com](mailto:truman.folkers91@gmail.com)
+  
+<img src="koi/koi.gif" width="256" alt="My koi" />
